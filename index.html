@@ -1,0 +1,356 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogr Landing Page</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #252b40;
+}
+
+.container {
+    width: 100%;
+    max-width: 390px;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ff8f75, #ff405c);
+    color: white;
+    padding: 25px 20px 60px;
+    border-radius: 0 0 0 70px;
+    height: 300px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.menu {
+    font-size: 25px;
+}
+
+.hero {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    padding: 10px 17px;
+    border-radius: 25px;
+    border: none;
+    font-weight: bold;
+    font-size: 10px;
+    margin: 4px;
+}
+
+.white {
+    background: white;
+    color: #ff5368;
+}
+
+.transparent {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+section h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+section h4 {
+    font-size: 15px;
+    margin: 25px 0 12px;
+}
+
+section p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #777b89;
+}
+
+/* GRAPH ILLUSTRATION */
+.graph {
+    height: 145px;
+    margin: 35px 0;
+    background: #282b43;
+    border-top: 15px solid #ff806b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.graph-box {
+    background: white;
+    width: 105px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ff596b;
+    font-size: 45px;
+}
+
+/* DARK PHONE SECTION */
+.dark-section {
+    background: #302f55;
+    color: white;
+    border-radius: 100px 0 100px 0;
+    padding-top: 55px;
+    padding-bottom: 55px;
+    margin-top: 40px;
+}
+
+.dark-section p {
+    color: #dddce8;
+}
+
+.phones {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.phone {
+    width: 75px;
+    height: 135px;
+    background: linear-gradient(#ff8977, #ff405d);
+    border: 5px solid #202034;
+    border-radius: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 12px;
+    position: relative;
+}
+
+.phone::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 30px;
+    height: 5px;
+    background: #202034;
+    border-radius: 0 0 5px 5px;
+}
+
+.phone.second {
+    background: white;
+    color: #333;
+    margin-top: 15px;
+}
+
+/* LAPTOP ILLUSTRATION */
+.laptop {
+    margin: 35px auto;
+    width: 180px;
+    height: 110px;
+    border: 6px solid #25253a;
+    border-top: 13px solid #ff806b;
+    border-radius: 12px;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    box-shadow: 0 8px 0 #ddd;
+}
+
+.laptop::after {
+    content: "";
+    width: 200px;
+    height: 5px;
+    background: #25253a;
+    position: absolute;
+    margin-top: 115px;
+}
+
+/* FOOTER */
+footer {
+    background: #24242c;
+    color: white;
+    padding: 40px 20px;
+    border-radius: 0 70px 0 0;
+    text-align: center;
+}
+
+footer h2 {
+    margin-bottom: 30px;
+}
+
+footer h4 {
+    margin: 20px 0 12px;
+}
+
+footer p {
+    font-size: 11px;
+    line-height: 2;
+    color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo">Blogr</div>
+            <div class="menu">&#9776;</div>
+        </nav>
+
+        <div class="hero">
+            <h2>A modern<br>publishing platform</h2>
+            <p>Grow your audience and build your online brand</p>
+
+            <button class="btn white">Start for free</button>
+            <button class="btn transparent">Learn More</button>
+        </div>
+    </header>
+
+    <!-- FIRST SECTION -->
+    <section>
+        <h3>Designed for the future</h3>
+
+        <div class="graph">
+            <div class="graph-box">〰</div>
+        </div>
+
+        <h4>Introducing an extensible editor</h4>
+        <p>
+            Blogr features an exceedingly intuitive interface
+            which lets you focus on one thing: creating content.
+            The editor supports management of multiple blogs
+            and allows easy customization.
+        </p>
+
+        <h4>Robust content management</h4>
+        <p>
+            Flexible content management enables users to
+            easily create and organize their content.
+            Manage everything with a simple and modern platform.
+        </p>
+    </section>
+
+    <!-- DARK SECTION -->
+    <section class="dark-section">
+
+        <div class="phones">
+            <div class="phone">Blogr</div>
+            <div class="phone second">Blogr</div>
+        </div>
+
+        <h3>State of the Art Infrastructure</h3>
+
+        <p>
+            With reliability and speed in mind,
+            our worldwide data centers provide
+            the backbone for ultra-fast connectivity.
+            This ensures your site remains online
+            and loads quickly everywhere.
+        </p>
+
+    </section>
+
+    <!-- THIRD SECTION -->
+    <section>
+
+        <div class="laptop">
+            <span>Blogr Dashboard</span>
+        </div>
+
+        <h4>Free, open, simple</h4>
+
+        <p>
+            Blogr is a free and open platform.
+            It gives you the tools you need to
+            create and manage your content
+            without unnecessary complications.
+        </p>
+
+        <h4>Powerful tooling</h4>
+
+        <p>
+            Blogr provides powerful tools that
+            help you build, manage and improve
+            your online publishing experience.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Blogr</h2>
+
+        <h4>Product</h4>
+        <p>
+            Overview<br>
+            Pricing<br>
+            Marketplace<br>
+            Features<br>
+            Integrations
+        </p>
+
+        <h4>Company</h4>
+        <p>
+            About<br>
+            Team<br>
+            Blog<br>
+            Careers
+        </p>
+
+        <h4>Connect</h4>
+        <p>
+            Contact<br>
+            Newsletter<br>
+            LinkedIn
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
